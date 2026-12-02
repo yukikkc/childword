@@ -6137,6 +6137,12 @@ const vocabulary =
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "授業参観に行ける", en: "Sometimes I can go to my kids' open classes.", exampleJp: "時々、子供の授業参観に行けます。", exampleEn: "Sometimes I can go to my kids' open classes." },
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "フリーランスのママ先生", en: "There are many freelance moms teaching on Native Camp.", exampleJp: "ネイティブキャンプにはフリーランスのママ先生がたくさんいますね。", exampleEn: "There are many freelance moms teaching on Native Camp." },
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "熱のとき仕事を休む？", en: "When your child has a fever, do you take time off work?", exampleJp: "お子さんが熱を出したとき、仕事は休みますか？", exampleEn: "When your child has a fever, do you take time off work?" },
-            { category: "⭐︎ 今週の練習 2026-11-30", jp: "次の質問に進みましょう", en: "Sorry, let's move on to the next question.", exampleJp: "すみません、次の質問に進みましょう。", exampleEn: "Sorry, let's move on to the next question." }
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "次の質問に進みましょう", en: "Sorry, let's move on to the next question.", exampleJp: "すみません、次の質問に進みましょう。", exampleEn: "Sorry, let's move on to the next question." },
+            // ===== 今週の練習 2026-11-30: TOEIC の結果を伝える（12/2 判明: L350 / R275 / 625） =====
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "TOEICの結果が出た", en: "I got my TOEIC score. I got 625.", exampleJp: "TOEIC の結果が出ました。625点でした。", exampleEn: "I got my TOEIC score. I got 625." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "リスニングとリーディング", en: "My listening score was 350, and my reading score was 275.", exampleJp: "リスニングは350点、リーディングは275点でした。", exampleEn: "My listening score was 350, and my reading score was 275." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "125点上がった", en: "Two years ago, I got 500, so it went up by 125 points.", exampleJp: "2年前は500点だったので、125点上がりました。", exampleEn: "Two years ago, I got 500, so it went up by 125 points." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "リーディングが苦手", en: "Reading is my weak point. I need to learn more words.", exampleJp: "リーディングが苦手です。もっと単語を覚えないといけません。", exampleEn: "Reading is my weak point. I need to learn more words." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "次の目標は700点", en: "My next goal is 700.", exampleJp: "次の目標は700点です。", exampleEn: "My next goal is 700." }
 
         ];
