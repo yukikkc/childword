@@ -6143,6 +6143,28 @@ const vocabulary =
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "リスニングとリーディング", en: "My listening score was 350, and my reading score was 275.", exampleJp: "リスニングは350点、リーディングは275点でした。", exampleEn: "My listening score was 350, and my reading score was 275." },
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "125点上がった", en: "Two years ago, I got 500, so it went up by 125 points.", exampleJp: "2年前は500点だったので、125点上がりました。", exampleEn: "Two years ago, I got 500, so it went up by 125 points." },
             { category: "⭐︎ 今週の練習 2026-11-30", jp: "リーディングが苦手", en: "Reading is my weak point. I need to learn more words.", exampleJp: "リーディングが苦手です。もっと単語を覚えないといけません。", exampleEn: "Reading is my weak point. I need to learn more words." },
-            { category: "⭐︎ 今週の練習 2026-11-30", jp: "次の目標は700点", en: "My next goal is 700.", exampleJp: "次の目標は700点です。", exampleEn: "My next goal is 700." }
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "次の目標は700点", en: "My next goal is 700.", exampleJp: "次の目標は700点です。", exampleEn: "My next goal is 700." },
+            // ===== 今週の練習 2026-11-30: Lesson 98（-ing 主語 / by / talk about / 選んだほうを先に） =====
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "TOEICのスコアが出た", en: "I just got my TOEIC score.", exampleJp: "TOEIC のスコアがちょうど出ました。", exampleEn: "I just got my TOEIC score." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "125点上がった", en: "So it went up by 125 points.", exampleJp: "なので125点上がりました。", exampleEn: "So it went up by 125 points." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "大人でも子供っぽい面", en: "It's hard to say. Even adults have a childish side.", exampleJp: "難しいですね。大人でも子供っぽい面があります。", exampleEn: "It's hard to say. Even adults have a childish side." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "24歳までに大人になる", en: "But I think people become mature by 24.", exampleJp: "でも、人は24歳までに大人になると思います。", exampleEn: "But I think people become mature by 24." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "アルバイトで大人になる", en: "Having a part-time job helps teens become mature.", exampleJp: "アルバイトをすると、10代は大人になります。", exampleEn: "Having a part-time job helps teens become mature." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "24歳ごろ自分が分かった", en: "I came to understand myself around 24.", exampleJp: "24歳ごろに自分のことが分かるようになりました。", exampleEn: "I came to understand myself around 24." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "やりたいことが分からなかった", en: "When I was a student, I didn't know what I wanted to do.", exampleJp: "学生のころは、何をしたいのか分かりませんでした。", exampleEn: "When I was a student, I didn't know what I wanted to do." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "上司への報告が苦手だった", en: "At work, I wasn't good at reporting to my boss.", exampleJp: "職場では、上司への報告が苦手でした。", exampleEn: "At work, I wasn't good at reporting to my boss." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "同僚のことを考えていなかった", en: "I didn't think about my coworkers.", exampleJp: "同僚のことを考えていませんでした。", exampleEn: "I didn't think about my coworkers." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "一人暮らしが最初の一歩", en: "I think living by myself was the first step.", exampleJp: "一人暮らしが最初の一歩だったと思います。", exampleEn: "I think living by myself was the first step." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "自分で生活する方法を学ぶ", en: "It's a good way to learn how to live on your own, because you have to cook dinner and do your own laundry.", exampleJp: "自分で夕食を作ったり洗濯したりするので、自立した生活を学ぶいい方法です。", exampleEn: "It's a good way to learn how to live on your own, because you have to cook dinner and do your own laundry." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "気持ちの支えが大事", en: "I think emotional support is more important.", exampleJp: "気持ちの支えのほうが大事だと思います。", exampleEn: "I think emotional support is more important." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "マレーシアで友達を作りたい", en: "I'd like to make some friends in Malaysia, because it will help my mental health.", exampleJp: "マレーシアで友達を作りたいです。気持ちの面で助けになるので。", exampleEn: "I'd like to make some friends in Malaysia, because it will help my mental health." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "ネットで情報が取れる", en: "I agree with you, but now we can get a lot of information online.", exampleJp: "そう思います。でも今はネットでたくさん情報が取れます。", exampleEn: "I agree with you, but now we can get a lot of information online." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "お金の問題は夫と話す", en: "I always talk about money problems with my husband.", exampleJp: "お金の問題はいつも夫と話します。", exampleEn: "I always talk about money problems with my husband." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "話さないと問題が大きくなる", en: "If we don't talk about it, the problem will get bigger.", exampleJp: "話さないと、問題が大きくなります。", exampleEn: "If we don't talk about it, the problem will get bigger." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "まずパートナーと話す", en: "First, we should talk to our partner.", exampleJp: "まずパートナーと話すべきです。", exampleEn: "First, we should talk to our partner." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "一番話しやすいのは収入", en: "The easiest part is my income.", exampleJp: "一番話しやすいのは私の収入のことです。", exampleEn: "The easiest part is my income." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "フリーランスで収入が不安定", en: "I'm a freelancer, so my income is unstable.", exampleJp: "フリーランスなので、収入が不安定です。", exampleEn: "I'm a freelancer, so my income is unstable." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "仕方ない", en: "It can't be helped.", exampleJp: "仕方ないです。", exampleEn: "It can't be helped." },
+            { category: "⭐︎ 今週の練習 2026-11-30", jp: "Bです、離れて信じる", en: "B, of course. Parents should trust them from a distance.", exampleJp: "もちろんBです。親は離れたところから信じるべきです。", exampleEn: "B, of course. Parents should trust them from a distance." }
 
         ];
