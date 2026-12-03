@@ -622,7 +622,7 @@
     </div>
 
     <!-- 5000語の語彙データを読み込み -->
-    <script src="vocabulary.js?261203"></script>
+    <script src="vocabulary.js?2612032"></script>
 
     <script>
         // グローバル変数
@@ -1008,6 +1008,42 @@
             return sequence.length > 0 ? sequence : [{ text: word.jp, lang: 'ja-JP', rate: speechRate, isLast: true }];
         }
 
+        // iPhone のサイレントモード対策
+        // 読み上げ（speechSynthesis）はサイレントモードだとスピーカーから鳴らない（イヤホンなら鳴る）。
+        // 無音の音声を <audio> で流して「メディア再生」扱いにすると、スピーカーからも鳴るようになる。
+        let silentAudio = null;
+        function createSilentWavUrl() {
+            const sampleRate = 8000, samples = 4000; // 0.5秒の無音
+            const buffer = new ArrayBuffer(44 + samples);
+            const v = new DataView(buffer);
+            const w = (o, str) => { for (let i = 0; i < str.length; i++) v.setUint8(o + i, str.charCodeAt(i)); };
+            w(0, 'RIFF'); v.setUint32(4, 36 + samples, true); w(8, 'WAVE');
+            w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+            v.setUint32(24, sampleRate, true); v.setUint32(28, sampleRate, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true);
+            w(36, 'data'); v.setUint32(40, samples, true);
+            for (let i = 0; i < samples; i++) v.setUint8(44 + i, 128);
+            return URL.createObjectURL(new Blob([buffer], { type: 'audio/wav' }));
+        }
+        function unlockSpeakerAudio() {
+            try {
+                if (navigator.audioSession) navigator.audioSession.type = 'playback';
+                if (!silentAudio) {
+                    silentAudio = new Audio(createSilentWavUrl());
+                    silentAudio.loop = true;
+                    silentAudio.setAttribute('playsinline', '');
+                }
+                if (silentAudio.paused) {
+                    const p = silentAudio.play();
+                    if (p && p.catch) p.catch(e => console.warn('無音再生できませんでした:', e));
+                }
+            } catch (e) {
+                console.warn('サイレントモード対策エラー:', e);
+            }
+        }
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden && silentAudio && !silentAudio.paused) silentAudio.pause();
+        });
+
         // 音声再生
         function playCurrentWord() {
             try {
@@ -1018,6 +1054,7 @@
 
                 if (!word) return;
 
+                unlockSpeakerAudio();
                 speechSynthesis.cancel();
                 isPlaying = true;
 
