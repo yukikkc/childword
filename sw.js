@@ -1,5 +1,5 @@
 // Service Worker for offline support
-const CACHE_NAME = 'child-word-v4-261215';
+const CACHE_NAME = 'child-word-v4-261216';
 const urlsToCache = [
   './index.html',
   './vocabulary.js',
