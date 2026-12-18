@@ -6294,6 +6294,139 @@ const vocabulary =
             { category: "⭐︎ 今週の練習 2026-12-14", jp: "怖くて体が固まった", en: "I was so scared that I froze.", exampleJp: "とても怖くて、体が固まってしまいました。", exampleEn: "I was so scared that I froze." },
             { category: "⭐︎ 今週の練習 2026-12-14", jp: "次の駅で降りた", en: "When the train stopped at the next station, I got off.", exampleJp: "電車が次の駅に止まったとき、降りました。", exampleEn: "When the train stopped at the next station, I got off." },
             { category: "⭐︎ 今週の練習 2026-12-14", jp: "別の車両に移った", en: "Then I moved to another car.", exampleJp: "それから別の車両に移りました。", exampleEn: "Then I moved to another car." },
-            { category: "⭐︎ 今週の練習 2026-12-14", jp: "記事の通り許すほうがいい", en: "The article says forgiving is better, and I agree. If they're honest, I want them to keep telling me things.", exampleJp: "記事では許すほうがいいとあって、私も同じ意見です。正直に話してくれたなら、これからも話してほしいからです。", exampleEn: "The article says forgiving is better, and I agree. If they're honest, I want them to keep telling me things." }
+            { category: "⭐︎ 今週の練習 2026-12-14", jp: "記事の通り許すほうがいい", en: "The article says forgiving is better, and I agree. If they're honest, I want them to keep telling me things.", exampleJp: "記事では許すほうがいいとあって、私も同じ意見です。正直に話してくれたなら、これからも話してほしいからです。", exampleEn: "The article says forgiving is better, and I agree. If they're honest, I want them to keep telling me things." },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "足先が冷えるの。エアコンだけだから、服を重ねて着てる。",
+                en: "My feet are cold. I only use the air conditioner, so I'm wearing a lot of layers.",
+                exampleJp: "足先が冷えるの。エアコンだけだから、服を重ねて着てる。",
+                exampleEn: "My feet are cold. I only use the air conditioner, so I'm wearing a lot of layers."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "子供のころ、24歳くらいまで、いつも人の目を気にしてた。",
+                en: "When I was a child, I always worried about what other people thought, until I was around 24.",
+                exampleJp: "子供のころ、24歳くらいまで、いつも人の目を気にしてた。",
+                exampleEn: "When I was a child, I always worried about what other people thought, until I was around 24."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "幸い、とても優しい先輩に出会って、いつも味方でいてくれた。",
+                en: "Fortunately, I met a very kind senior colleague, and she was always on my side.",
+                exampleJp: "幸い、とても優しい先輩に出会って、いつも味方でいてくれた。",
+                exampleEn: "Fortunately, I met a very kind senior colleague, and she was always on my side."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "それから、人の目をあまり気にしなくなった。",
+                en: "After that, I stopped worrying so much about what other people thought.",
+                exampleJp: "それから、人の目をあまり気にしなくなった。",
+                exampleEn: "After that, I stopped worrying so much about what other people thought."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "自分の意見が言えなくて、友達に合わせてた。",
+                en: "I couldn't say my opinion, so I just went along with my friends.",
+                exampleJp: "自分の意見が言えなくて、友達に合わせてた。",
+                exampleEn: "I couldn't say my opinion, so I just went along with my friends."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "悪い子たちとは距離を置いてたから、悪いことは一度もしなかった。",
+                en: "I stayed away from bad kids, so I never did anything wrong.",
+                exampleJp: "悪い子たちとは距離を置いてたから、悪いことは一度もしなかった。",
+                exampleEn: "I stayed away from bad kids, so I never did anything wrong."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "たいてい母に話してて、母はいつも聞いてくれた。",
+                en: "I usually talked to my mother, and she always listened to me.",
+                exampleJp: "たいてい母に話してて、母はいつも聞いてくれた。",
+                exampleEn: "I usually talked to my mother, and she always listened to me."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "よくないと思う。一度顔が映ると、デジタルタトゥーになるから。",
+                en: "I don't think it's okay, because once someone's face is shown, it becomes a digital tattoo.",
+                exampleJp: "よくないと思う。一度顔が映ると、デジタルタトゥーになるから。",
+                exampleEn: "I don't think it's okay, because once someone's face is shown, it becomes a digital tattoo."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "顔の写真はアップしない。後ろ姿の写真だけ。",
+                en: "I don't post photos of my face. I only post photos taken from behind.",
+                exampleJp: "顔の写真はアップしない。後ろ姿の写真だけ。",
+                exampleEn: "I don't post photos of my face. I only post photos taken from behind."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "インスタは使ってない。Xで主に文章を投稿してる。",
+                en: "I don't use Instagram. I mainly post text on X.",
+                exampleJp: "インスタは使ってない。Xで主に文章を投稿してる。",
+                exampleEn: "I don't use Instagram. I mainly post text on X."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "その通りだね。",
+                en: "You're right.",
+                exampleJp: "その通りだね。",
+                exampleEn: "You're right."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "ネットにずっと残る記録のほうが悪いと思う。消せないから。",
+                en: "I think a permanent online record is worse, because it can't be erased.",
+                exampleJp: "ネットにずっと残る記録のほうが悪いと思う。消せないから。",
+                exampleEn: "I think a permanent online record is worse, because it can't be erased."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "停学になっても、転校したり、別の地域に引っ越したりできる。",
+                en: "If a student gets suspended, they can change schools or move to another area.",
+                exampleJp: "停学になっても、転校したり、別の地域に引っ越したりできる。",
+                exampleEn: "If a student gets suspended, they can change schools or move to another area."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "停学になったことは一度もない。",
+                en: "I've never been suspended.",
+                exampleJp: "停学になったことは一度もない。",
+                exampleEn: "I've never been suspended."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "中学のとき、下の学年の生徒が3階の窓から落ちたの。",
+                en: "When I was in junior high, a younger student fell from a third-floor window.",
+                exampleJp: "中学のとき、下の学年の生徒が3階の窓から落ちたの。",
+                exampleEn: "When I was in junior high, a younger student fell from a third-floor window."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "運がよかった。けがだけで済んだ。",
+                en: "She was lucky. She was only injured.",
+                exampleJp: "運がよかった。けがだけで済んだ。",
+                exampleEn: "She was lucky. She was only injured."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "授業中で、その子が落ちたときの音を聞いた。",
+                en: "I was in class, and I heard the sound when she fell.",
+                exampleJp: "授業中で、その子が落ちたときの音を聞いた。",
+                exampleEn: "I was in class, and I heard the sound when she fell."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "子供が悪いことをするときは、話せない悩みがあることが多い。だから大人は話を聞くべき。",
+                en: "When kids do something bad, they often have problems they can't talk about. So adults should listen to them.",
+                exampleJp: "子供が悪いことをするときは、話せない悩みがあることが多い。だから大人は話を聞くべき。",
+                exampleEn: "When kids do something bad, they often have problems they can't talk about. So adults should listen to them."
+            },
+            {
+                category: "⭐︎ 今週の練習 2026-12-14",
+                jp: "仕事は5時か6時に終わるの？",
+                en: "Do you finish work at five or six?",
+                exampleJp: "仕事は5時か6時に終わるの？",
+                exampleEn: "Do you finish work at five or six?"
+            }
 
         ];
